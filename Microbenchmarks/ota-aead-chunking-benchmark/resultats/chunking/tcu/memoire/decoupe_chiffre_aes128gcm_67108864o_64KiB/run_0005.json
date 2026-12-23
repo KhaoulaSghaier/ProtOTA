@@ -1,0 +1,23 @@
+{
+ "condition": {
+  "mode": "gcm",
+  "cle_bits": 128,
+  "taille": 67108864,
+  "chunk": 65536,
+  "strategie": "decoupe_chiffre"
+ },
+ "repetition": 5,
+ "avant": {
+  "frequence_MHz": 1600.0,
+  "temperature_C": 64.0
+ },
+ "apres": {
+  "frequence_MHz": 1600.0,
+  "temperature_C": 64.0
+ },
+ "rss_base_MiB": 26.296875,
+ "rss_pic_MiB": 26.421875,
+ "rss_ajoute_MiB": 0.125,
+ "premier_octet_ms": 0.7752550300210714,
+ "total_fichier_ms": 276.63841005414724
+}

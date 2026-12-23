@@ -1,0 +1,27 @@
+{
+ "experience": "gcm_ccm",
+ "role": "oem",
+ "machine": {
+  "noeud": "f1894df48ea7",
+  "architecture": "x86_64",
+  "noyau": "5.15.0-208-generic",
+  "cpu": "Intel(R) Xeon(R) Gold 5122 CPU @ 3.60GHz",
+  "accelerations": [
+   "aes",
+   "avx",
+   "avx2",
+   "avx512f",
+   "pclmulqdq"
+  ],
+  "python": "3.12.16",
+  "cryptography": "50.0.2",
+  "openssl_du_benchmark": "OpenSSL 4.0.3 29 Sep 2026",
+  "gouverneur": "powersave"
+ },
+ "code_sha256": "bea2afb7a5dade3ab80d18ce0c55fbd64983939c7e19ee5d20670e2c4943cc68",
+ "parametres": {
+  "cpu": 0,
+  "appels_latence": 5,
+  "cible_s": 1.0
+ }
+}

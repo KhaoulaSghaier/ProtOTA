@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+donnees/
+essai/
+
+# Sorties locales régénérables, et archive de transfert
+/figures/
+/tableaux/
+resultats.zip
+*.zip

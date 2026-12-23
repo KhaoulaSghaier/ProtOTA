@@ -1,0 +1,25 @@
+{
+ "experience": "chunking",
+ "role": "tcu",
+ "machine": {
+  "noeud": "tcu-12",
+  "architecture": "aarch64",
+  "noyau": "6.12.0-00021-g85859db02e1c",
+  "cpu": "Gateworks Venice GW74xx i.MX8MP board",
+  "accelerations": [
+   "aes",
+   "pmull",
+   "sha2"
+  ],
+  "python": "3.12.3",
+  "cryptography": "50.0.2",
+  "openssl_du_benchmark": "OpenSSL 4.0.3 29 Sep 2026",
+  "gouverneur": "performance"
+ },
+ "code_sha256": "bea2afb7a5dade3ab80d18ce0c55fbd64983939c7e19ee5d20670e2c4943cc68",
+ "parametres": {
+  "cpu": 0,
+  "appels_latence": 5,
+  "cible_s": 1.0
+ }
+}

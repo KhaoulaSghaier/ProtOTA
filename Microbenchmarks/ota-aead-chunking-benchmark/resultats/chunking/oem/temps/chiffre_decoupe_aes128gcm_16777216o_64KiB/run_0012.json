@@ -1,0 +1,57 @@
+{
+ "condition": {
+  "mode": "gcm",
+  "cle_bits": 128,
+  "taille": 16777216,
+  "chunk": 65536,
+  "strategie": "chiffre_decoupe"
+ },
+ "repetition": 12,
+ "avant": {
+  "frequence_MHz": 3328.73,
+  "temperature_C": 37.0
+ },
+ "apres": {
+  "frequence_MHz": 3054.185,
+  "temperature_C": 37.0
+ },
+ "latences_ms": [
+  50.202275975607336,
+  44.827832956798375,
+  42.388700996525586,
+  48.441426013596356,
+  41.39135801233351
+ ],
+ "phases_ms": [
+  {
+   "aes": 13.113556080497801,
+   "sha256": 37.07750700414181,
+   "assemblage": 0.0
+  },
+  {
+   "aes": 4.063238971866667,
+   "sha256": 40.747678955085576,
+   "assemblage": 0.0
+  },
+  {
+   "aes": 4.185852012597024,
+   "sha256": 38.18700404372066,
+   "assemblage": 0.0
+  },
+  {
+   "aes": 4.326167982071638,
+   "sha256": 44.107616995461285,
+   "assemblage": 0.0
+  },
+  {
+   "aes": 4.433666937984526,
+   "sha256": 36.941930069588125,
+   "assemblage": 0.0
+  }
+ ],
+ "appels_lot": 24,
+ "lot_ms_par_appel": 41.395280917640775,
+ "cpu_ms_par_appel": 41.39061345833333,
+ "octets_diffuses": 16777232,
+ "empreinte_chiffre": "30c1f03568052594c26807c574b3f599b8fb64b5ad4eca273338e65b803a4c3a"
+}

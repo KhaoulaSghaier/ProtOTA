@@ -1,0 +1,37 @@
+{
+ "condition": {
+  "mode": "gcm",
+  "cle_bits": 256,
+  "taille": 67108864,
+  "chunk": 65536,
+  "strategie": "decoupe_chiffre"
+ },
+ "repetition": 16,
+ "avant": {
+  "frequence_MHz": 2087.817,
+  "temperature_C": 38.0
+ },
+ "apres": {
+  "frequence_MHz": 2757.875,
+  "temperature_C": 37.0
+ },
+ "latences_ms": [
+  53.87253500521183,
+  54.08098502084613,
+  54.23917493317276,
+  56.00277706980705,
+  54.11753000225872
+ ],
+ "phases_ms": [
+  {},
+  {},
+  {},
+  {},
+  {}
+ ],
+ "appels_lot": 19,
+ "lot_ms_par_appel": 62.947665739461385,
+ "cpu_ms_par_appel": 62.941666105263145,
+ "octets_diffuses": 67125248,
+ "empreinte_chiffre": "f203f5032650b8e04ceb59df6504e40527052315f1a6458beb4545b097864680"
+}
