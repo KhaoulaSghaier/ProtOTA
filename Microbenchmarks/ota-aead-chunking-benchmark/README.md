@@ -9,8 +9,13 @@ Deux questions, mesurées côté OEM (serveur Xeon) et côté TCU (i.MX8M Plus) 
 
 Campagne complète : OEM = Intel Xeon Gold 5122 (Python 3.12 dans Docker), TCU = tcu-12, Gateworks Venice
 GW74xx i.MX8M Plus. OpenSSL 4.0.3 et cryptography 50.0.2 des deux côtés, 30 répétitions, chunks de 64 KiB.
-Données brutes dans [`resultats/`](resultats/), figures et tableaux dans [`fr/`](fr/) et [`en/`](en/)
-(synthèse complète : [`fr/tableaux/synthese.md`](fr/tableaux/synthese.md)).
+Données brutes dans [`resultats/`](resultats/). Figures et tableaux par côté :
+
+- [`oem/`](oem/) : serveur, chiffrement et protection (synthèse : [`oem/tableaux/synthese.md`](oem/tableaux/synthese.md))
+- [`tcu/`](tcu/) : tcu-12, déchiffrement, ouverture et mémoire (synthèse : [`tcu/tableaux/synthese.md`](tcu/tableaux/synthese.md))
+
+Les deux machines ont traité exactement les mêmes chiffrés : les empreintes SHA-256 enregistrées des deux côtés
+sont identiques (contrôle fait par `python analyse.py` sans `--cote`).
 
 **1. GCM plutôt que CCM.** CCM est plus lent des deux côtés :
 
@@ -84,9 +89,9 @@ Copier `resultats/` de la TCU et du serveur dans un même dossier `resultats/`, 
 
 ```bash
 python analyse.py                 # --langue en pour des figures en anglais
-# Les dossiers fr/ et en/ du dépôt viennent de :
-#   python analyse.py --sortie fr
-#   python analyse.py --langue en --sortie en
+# Les dossiers oem/ et tcu/ du dépôt viennent de :
+#   python analyse.py --cote oem --sortie oem
+#   python analyse.py --cote tcu --sortie tcu
 ```
 
 | Sortie | Contenu |

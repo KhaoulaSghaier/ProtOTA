@@ -3,6 +3,7 @@
 
   python analyse.py                      # lit resultats/, écrit figures/ et tableaux/
   python analyse.py --langue en          # figures en anglais (papier)
+  python analyse.py --cote oem --sortie oem   # un seul côté (idem avec tcu)
 
 Un point = la moyenne d'une répétition. Intervalles : bootstrap à 95 % sur les répétitions.
 """
@@ -266,10 +267,14 @@ def main():
     ap.add_argument("--resultats", type=Path, default=Path("resultats"))
     ap.add_argument("--sortie", type=Path, default=Path("."))
     ap.add_argument("--langue", choices=["fr", "en"], default="fr")
+    ap.add_argument("--cote", choices=["oem", "tcu"], help="ne garder qu'un côté (défaut : les deux)")
     a = ap.parse_args()
     d, camp = charger(a.resultats)
+    if a.cote:
+        d = {k: v for k, v in d.items() if k[1] == a.cote}
+        camp = {k: v for k, v in camp.items() if k[1] == a.cote}
     if not d:
-        raise SystemExit(f"Aucun résultat dans {a.resultats}/")
+        raise SystemExit(f"Aucun résultat dans {a.resultats}/" + (f" pour le côté {a.cote}" if a.cote else ""))
     plt.rcParams.update({"font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10, "legend.fontsize": 9, "xtick.labelsize": 9,
                          "ytick.labelsize": 9, "axes.spines.top": False, "axes.spines.right": False, "legend.frameon": False,
                          "savefig.dpi": 300, "savefig.bbox": "tight", "pdf.fonttype": 42, "figure.constrained_layout.use": True})
